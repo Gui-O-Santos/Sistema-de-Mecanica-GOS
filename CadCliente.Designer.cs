@@ -65,8 +65,6 @@
             lblPais = new Label();
             cbbEstado = new ComboBox();
             ptb = new PictureBox();
-            txbComplemento = new TextBox();
-            lblComplemento = new Label();
             ((System.ComponentModel.ISupportInitialize)ptb).BeginInit();
             SuspendLayout();
             // 
@@ -97,7 +95,6 @@
             btnCadastrar.TabIndex = 2;
             btnCadastrar.Text = "Cadastrar";
             btnCadastrar.UseVisualStyleBackColor = true;
-            btnCadastrar.Click += btnCadastrar_Click;
             // 
             // lblCodigo
             // 
@@ -175,9 +172,9 @@
             // 
             // txbCEP
             // 
-            txbCEP.Location = new Point(534, 204);
+            txbCEP.Location = new Point(563, 204);
             txbCEP.Name = "txbCEP";
-            txbCEP.Size = new Size(254, 23);
+            txbCEP.Size = new Size(213, 23);
             txbCEP.TabIndex = 11;
             // 
             // lblCEP
@@ -185,7 +182,7 @@
             lblCEP.AutoSize = true;
             lblCEP.BackColor = Color.Transparent;
             lblCEP.ForeColor = SystemColors.ControlLightLight;
-            lblCEP.Location = new Point(500, 212);
+            lblCEP.Location = new Point(529, 212);
             lblCEP.Name = "lblCEP";
             lblCEP.Size = new Size(28, 15);
             lblCEP.TabIndex = 10;
@@ -193,9 +190,9 @@
             // 
             // txbRuaAvenida
             // 
-            txbRuaAvenida.Location = new Point(581, 247);
+            txbRuaAvenida.Location = new Point(610, 247);
             txbRuaAvenida.Name = "txbRuaAvenida";
-            txbRuaAvenida.Size = new Size(207, 23);
+            txbRuaAvenida.Size = new Size(166, 23);
             txbRuaAvenida.TabIndex = 13;
             // 
             // lblRuaAvenida
@@ -203,7 +200,7 @@
             lblRuaAvenida.AutoSize = true;
             lblRuaAvenida.BackColor = Color.Transparent;
             lblRuaAvenida.ForeColor = SystemColors.ControlLightLight;
-            lblRuaAvenida.Location = new Point(500, 255);
+            lblRuaAvenida.Location = new Point(529, 255);
             lblRuaAvenida.Name = "lblRuaAvenida";
             lblRuaAvenida.Size = new Size(75, 15);
             lblRuaAvenida.TabIndex = 12;
@@ -211,9 +208,9 @@
             // 
             // txbNº
             // 
-            txbNº.Location = new Point(527, 286);
+            txbNº.Location = new Point(556, 286);
             txbNº.Name = "txbNº";
-            txbNº.Size = new Size(29, 23);
+            txbNº.Size = new Size(220, 23);
             txbNº.TabIndex = 15;
             // 
             // lblNº
@@ -221,7 +218,7 @@
             lblNº.AutoSize = true;
             lblNº.BackColor = Color.Transparent;
             lblNº.ForeColor = SystemColors.ControlLightLight;
-            lblNº.Location = new Point(500, 294);
+            lblNº.Location = new Point(529, 294);
             lblNº.Name = "lblNº";
             lblNº.Size = new Size(21, 15);
             lblNº.TabIndex = 14;
@@ -229,9 +226,9 @@
             // 
             // txbBairro
             // 
-            txbBairro.Location = new Point(544, 333);
+            txbBairro.Location = new Point(573, 333);
             txbBairro.Name = "txbBairro";
-            txbBairro.Size = new Size(244, 23);
+            txbBairro.Size = new Size(203, 23);
             txbBairro.TabIndex = 17;
             // 
             // lblBairro
@@ -239,7 +236,7 @@
             lblBairro.AutoSize = true;
             lblBairro.BackColor = Color.Transparent;
             lblBairro.ForeColor = SystemColors.ControlLightLight;
-            lblBairro.Location = new Point(500, 341);
+            lblBairro.Location = new Point(529, 341);
             lblBairro.Name = "lblBairro";
             lblBairro.Size = new Size(38, 15);
             lblBairro.TabIndex = 16;
@@ -247,9 +244,9 @@
             // 
             // txbCidade
             // 
-            txbCidade.Location = new Point(544, 377);
+            txbCidade.Location = new Point(573, 377);
             txbCidade.Name = "txbCidade";
-            txbCidade.Size = new Size(244, 23);
+            txbCidade.Size = new Size(203, 23);
             txbCidade.TabIndex = 19;
             // 
             // lblCidade
@@ -257,7 +254,7 @@
             lblCidade.AutoSize = true;
             lblCidade.BackColor = Color.Transparent;
             lblCidade.ForeColor = SystemColors.ControlLightLight;
-            lblCidade.Location = new Point(500, 385);
+            lblCidade.Location = new Point(529, 385);
             lblCidade.Name = "lblCidade";
             lblCidade.Size = new Size(44, 15);
             lblCidade.TabIndex = 18;
@@ -268,7 +265,7 @@
             lblEstado.AutoSize = true;
             lblEstado.BackColor = Color.Transparent;
             lblEstado.ForeColor = SystemColors.ControlLightLight;
-            lblEstado.Location = new Point(500, 427);
+            lblEstado.Location = new Point(529, 427);
             lblEstado.Name = "lblEstado";
             lblEstado.Size = new Size(42, 15);
             lblEstado.TabIndex = 20;
@@ -387,13 +384,12 @@
             btnCancelar.TabIndex = 33;
             btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = true;
-            btnCancelar.Click += btnCancelar_Click;
             // 
             // txbPais
             // 
-            txbPais.Location = new Point(548, 461);
+            txbPais.Location = new Point(577, 461);
             txbPais.Name = "txbPais";
-            txbPais.Size = new Size(240, 23);
+            txbPais.Size = new Size(199, 23);
             txbPais.TabIndex = 35;
             // 
             // lblPais
@@ -401,7 +397,7 @@
             lblPais.AutoSize = true;
             lblPais.BackColor = Color.Transparent;
             lblPais.ForeColor = SystemColors.ControlLightLight;
-            lblPais.Location = new Point(500, 469);
+            lblPais.Location = new Point(529, 469);
             lblPais.Name = "lblPais";
             lblPais.Size = new Size(28, 15);
             lblPais.TabIndex = 34;
@@ -411,9 +407,9 @@
             // 
             cbbEstado.FormattingEnabled = true;
             cbbEstado.Items.AddRange(new object[] { "Acre", "Alagoas", "Amapá", "Amazonas", "Bahia", "Ceará", "Distrito Federal", "Espírito Santo", "Goiás", "Maranhão", "Mato Grosso", "Mato Grosso do Sul", "Minas Gerais", "Pará", "Paraíba", "Paraná", "Pernambuco", "Piauí", "Rio de Janeiro", "Rio Grande do Norte", "Rio Grande do Sul", "Rondônia", "Roraima", "Santa Catarina", "São Paulo", "Sergipe", "Tocantins" });
-            cbbEstado.Location = new Point(548, 419);
+            cbbEstado.Location = new Point(577, 419);
             cbbEstado.Name = "cbbEstado";
-            cbbEstado.Size = new Size(240, 23);
+            cbbEstado.Size = new Size(199, 23);
             cbbEstado.TabIndex = 36;
             // 
             // ptb
@@ -427,24 +423,6 @@
             ptb.TabIndex = 37;
             ptb.TabStop = false;
             // 
-            // txbComplemento
-            // 
-            txbComplemento.Location = new Point(642, 286);
-            txbComplemento.Name = "txbComplemento";
-            txbComplemento.Size = new Size(146, 23);
-            txbComplemento.TabIndex = 39;
-            // 
-            // lblComplemento
-            // 
-            lblComplemento.AutoSize = true;
-            lblComplemento.BackColor = Color.Transparent;
-            lblComplemento.ForeColor = SystemColors.ControlLightLight;
-            lblComplemento.Location = new Point(560, 294);
-            lblComplemento.Name = "lblComplemento";
-            lblComplemento.Size = new Size(84, 15);
-            lblComplemento.TabIndex = 38;
-            lblComplemento.Text = "Complemento";
-            // 
             // CadCliente
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -452,8 +430,6 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(800, 511);
-            Controls.Add(txbComplemento);
-            Controls.Add(lblComplemento);
             Controls.Add(ptb);
             Controls.Add(cbbEstado);
             Controls.Add(txbPais);
@@ -536,7 +512,5 @@
         private Label lblPais;
         private ComboBox cbbEstado;
         private PictureBox ptb;
-        private TextBox txbComplemento;
-        private Label lblComplemento;
     }
 }

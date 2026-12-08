@@ -26,15 +26,5 @@ namespace SistemaMecanica_GOS
             CadCliente dashboard = new CadCliente();
             dashboard.Show();
         }
-
-        private void fornecedoresToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            //Esconder a tela de inicial
-            this.Hide();
-
-            //Iniciar nova tela
-            CadFornecedor dashboard = new CadFornecedor();
-            dashboard.Show();
-        }
     }
 }
