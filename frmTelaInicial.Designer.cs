@@ -45,21 +45,21 @@
             orçamentoToolStripMenuItem = new ToolStripMenuItem();
             peçasToolStripMenuItem = new ToolStripMenuItem();
             relatórioToolStripMenuItem = new ToolStripMenuItem();
+            veículosToolStripMenuItem = new ToolStripMenuItem();
             consultaToolStripMenuItem = new ToolStripMenuItem();
             clientesToolStripMenuItem1 = new ToolStripMenuItem();
             fornecedoresToolStripMenuItem1 = new ToolStripMenuItem();
             financeiroToolStripMenuItem = new ToolStripMenuItem();
             toolStripMenuItem1 = new ToolStripMenuItem();
-            veículosToolStripMenuItem = new ToolStripMenuItem();
-            ajustesToolStripMenuItem = new ToolStripMenuItem();
-            ajudaToolStripMenuItem = new ToolStripMenuItem();
-            sobreNosToolStripMenuItem = new ToolStripMenuItem();
-            configToolStripMenuItem = new ToolStripMenuItem();
             orçamentosToolStripMenuItem = new ToolStripMenuItem();
             peçasToolStripMenuItem1 = new ToolStripMenuItem();
             relatórioToolStripMenuItem1 = new ToolStripMenuItem();
-            veículosToolStripMenuItem1 = new ToolStripMenuItem();
             consultaToolStripMenuItem1 = new ToolStripMenuItem();
+            veículosToolStripMenuItem1 = new ToolStripMenuItem();
+            ajustesToolStripMenuItem = new ToolStripMenuItem();
+            configToolStripMenuItem = new ToolStripMenuItem();
+            ajudaToolStripMenuItem = new ToolStripMenuItem();
+            sobreNosToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -165,12 +165,14 @@
             clientesToolStripMenuItem.Name = "clientesToolStripMenuItem";
             clientesToolStripMenuItem.Size = new Size(180, 22);
             clientesToolStripMenuItem.Text = "Clientes";
+            clientesToolStripMenuItem.Click += clientesToolStripMenuItem_Click;
             // 
             // fornecedoresToolStripMenuItem
             // 
             fornecedoresToolStripMenuItem.Name = "fornecedoresToolStripMenuItem";
             fornecedoresToolStripMenuItem.Size = new Size(180, 22);
             fornecedoresToolStripMenuItem.Text = "Fornecedores";
+            fornecedoresToolStripMenuItem.Click += fornecedoresToolStripMenuItem_Click;
             // 
             // ordemDeServiçoToolStripMenuItem
             // 
@@ -196,6 +198,12 @@
             relatórioToolStripMenuItem.Size = new Size(180, 22);
             relatórioToolStripMenuItem.Text = "Relatório";
             // 
+            // veículosToolStripMenuItem
+            // 
+            veículosToolStripMenuItem.Name = "veículosToolStripMenuItem";
+            veículosToolStripMenuItem.Size = new Size(180, 22);
+            veículosToolStripMenuItem.Text = "Veículos";
+            // 
             // consultaToolStripMenuItem
             // 
             consultaToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { clientesToolStripMenuItem1, fornecedoresToolStripMenuItem1, financeiroToolStripMenuItem, toolStripMenuItem1, orçamentosToolStripMenuItem, peçasToolStripMenuItem1, relatórioToolStripMenuItem1, consultaToolStripMenuItem1, veículosToolStripMenuItem1 });
@@ -206,32 +214,56 @@
             // clientesToolStripMenuItem1
             // 
             clientesToolStripMenuItem1.Name = "clientesToolStripMenuItem1";
-            clientesToolStripMenuItem1.Size = new Size(180, 22);
+            clientesToolStripMenuItem1.Size = new Size(168, 22);
             clientesToolStripMenuItem1.Text = "Clientes";
             // 
             // fornecedoresToolStripMenuItem1
             // 
             fornecedoresToolStripMenuItem1.Name = "fornecedoresToolStripMenuItem1";
-            fornecedoresToolStripMenuItem1.Size = new Size(180, 22);
+            fornecedoresToolStripMenuItem1.Size = new Size(168, 22);
             fornecedoresToolStripMenuItem1.Text = "Fornecedores";
             // 
             // financeiroToolStripMenuItem
             // 
             financeiroToolStripMenuItem.Name = "financeiroToolStripMenuItem";
-            financeiroToolStripMenuItem.Size = new Size(180, 22);
+            financeiroToolStripMenuItem.Size = new Size(168, 22);
             financeiroToolStripMenuItem.Text = "Financeiro";
             // 
             // toolStripMenuItem1
             // 
             toolStripMenuItem1.Name = "toolStripMenuItem1";
-            toolStripMenuItem1.Size = new Size(180, 22);
+            toolStripMenuItem1.Size = new Size(168, 22);
             toolStripMenuItem1.Text = "Ordem de Serviço";
             // 
-            // veículosToolStripMenuItem
+            // orçamentosToolStripMenuItem
             // 
-            veículosToolStripMenuItem.Name = "veículosToolStripMenuItem";
-            veículosToolStripMenuItem.Size = new Size(180, 22);
-            veículosToolStripMenuItem.Text = "Veículos";
+            orçamentosToolStripMenuItem.Name = "orçamentosToolStripMenuItem";
+            orçamentosToolStripMenuItem.Size = new Size(168, 22);
+            orçamentosToolStripMenuItem.Text = "Orçamentos";
+            // 
+            // peçasToolStripMenuItem1
+            // 
+            peçasToolStripMenuItem1.Name = "peçasToolStripMenuItem1";
+            peçasToolStripMenuItem1.Size = new Size(168, 22);
+            peçasToolStripMenuItem1.Text = "Peças";
+            // 
+            // relatórioToolStripMenuItem1
+            // 
+            relatórioToolStripMenuItem1.Name = "relatórioToolStripMenuItem1";
+            relatórioToolStripMenuItem1.Size = new Size(168, 22);
+            relatórioToolStripMenuItem1.Text = "Relatório";
+            // 
+            // consultaToolStripMenuItem1
+            // 
+            consultaToolStripMenuItem1.Name = "consultaToolStripMenuItem1";
+            consultaToolStripMenuItem1.Size = new Size(168, 22);
+            consultaToolStripMenuItem1.Text = "Consulta";
+            // 
+            // veículosToolStripMenuItem1
+            // 
+            veículosToolStripMenuItem1.Name = "veículosToolStripMenuItem1";
+            veículosToolStripMenuItem1.Size = new Size(168, 22);
+            veículosToolStripMenuItem1.Text = "Veículos";
             // 
             // ajustesToolStripMenuItem
             // 
@@ -239,6 +271,12 @@
             ajustesToolStripMenuItem.Name = "ajustesToolStripMenuItem";
             ajustesToolStripMenuItem.Size = new Size(57, 20);
             ajustesToolStripMenuItem.Text = "Ajustes";
+            // 
+            // configToolStripMenuItem
+            // 
+            configToolStripMenuItem.Name = "configToolStripMenuItem";
+            configToolStripMenuItem.Size = new Size(151, 22);
+            configToolStripMenuItem.Text = "Configurações";
             // 
             // ajudaToolStripMenuItem
             // 
@@ -253,43 +291,7 @@
             sobreNosToolStripMenuItem.Size = new Size(104, 22);
             sobreNosToolStripMenuItem.Text = "Sobre";
             // 
-            // configToolStripMenuItem
-            // 
-            configToolStripMenuItem.Name = "configToolStripMenuItem";
-            configToolStripMenuItem.Size = new Size(180, 22);
-            configToolStripMenuItem.Text = "Configurações";
-            // 
-            // orçamentosToolStripMenuItem
-            // 
-            orçamentosToolStripMenuItem.Name = "orçamentosToolStripMenuItem";
-            orçamentosToolStripMenuItem.Size = new Size(180, 22);
-            orçamentosToolStripMenuItem.Text = "Orçamentos";
-            // 
-            // peçasToolStripMenuItem1
-            // 
-            peçasToolStripMenuItem1.Name = "peçasToolStripMenuItem1";
-            peçasToolStripMenuItem1.Size = new Size(180, 22);
-            peçasToolStripMenuItem1.Text = "Peças";
-            // 
-            // relatórioToolStripMenuItem1
-            // 
-            relatórioToolStripMenuItem1.Name = "relatórioToolStripMenuItem1";
-            relatórioToolStripMenuItem1.Size = new Size(180, 22);
-            relatórioToolStripMenuItem1.Text = "Relatório";
-            // 
-            // veículosToolStripMenuItem1
-            // 
-            veículosToolStripMenuItem1.Name = "veículosToolStripMenuItem1";
-            veículosToolStripMenuItem1.Size = new Size(180, 22);
-            veículosToolStripMenuItem1.Text = "Veículos";
-            // 
-            // consultaToolStripMenuItem1
-            // 
-            consultaToolStripMenuItem1.Name = "consultaToolStripMenuItem1";
-            consultaToolStripMenuItem1.Size = new Size(180, 22);
-            consultaToolStripMenuItem1.Text = "Consulta";
-            // 
-            // TelaInicial
+            // frmTelaInicial
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -307,7 +309,7 @@
             Controls.Add(btnClientes);
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
-            Name = "TelaInicial";
+            Name = "frmTelaInicial";
             Text = "TelaInicial";
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
